@@ -5,7 +5,7 @@ const app = new Hono()
 
 app.get('/', (c) => {
   console.log("Honoooooo!!!!")
-  return c.text('Hello Hono! Auto-deployed from main by OutRay Ship.')
+  return c.text('Hello Hono! Deployed by OutRay Ship on Firecracker.')
 })
 
 serve({
